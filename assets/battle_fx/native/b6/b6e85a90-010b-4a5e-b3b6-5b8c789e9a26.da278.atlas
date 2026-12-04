@@ -1,0 +1,76 @@
+
+gw_3.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gw_3/gw3_Body
+  rotate: true
+  xy: 748, 100
+  size: 187, 220
+  orig: 187, 220
+  offset: 0, 0
+  index: -1
+gw_3/gw3_Dan
+  rotate: false
+  xy: 2, 246
+  size: 430, 226
+  orig: 430, 226
+  offset: 0, 0
+  index: -1
+gw_3/gw3_Head
+  rotate: true
+  xy: 774, 289
+  size: 183, 232
+  orig: 183, 232
+  offset: 0, 0
+  index: -1
+gw_3/gw3_Head2
+  rotate: true
+  xy: 434, 116
+  size: 181, 312
+  orig: 181, 312
+  offset: 0, 0
+  index: -1
+gw_3/gw3_L_Foot
+  rotate: true
+  xy: 342, 4
+  size: 110, 114
+  orig: 110, 114
+  offset: 0, 0
+  index: -1
+gw_3/gw3_R_Foot
+  rotate: true
+  xy: 342, 4
+  size: 110, 114
+  orig: 110, 114
+  offset: 0, 0
+  index: -1
+gw_3/gw3_L_Leg
+  rotate: false
+  xy: 2, 2
+  size: 68, 67
+  orig: 68, 67
+  offset: 0, 0
+  index: -1
+gw_3/gw3_R_Leg
+  rotate: false
+  xy: 2, 2
+  size: 68, 67
+  orig: 68, 67
+  offset: 0, 0
+  index: -1
+gw_3/gw3_L_Wing
+  rotate: false
+  xy: 2, 71
+  size: 338, 173
+  orig: 338, 173
+  offset: 0, 0
+  index: -1
+gw_3/gw3_R_Wing
+  rotate: false
+  xy: 434, 299
+  size: 338, 173
+  orig: 338, 173
+  offset: 0, 0
+  index: -1

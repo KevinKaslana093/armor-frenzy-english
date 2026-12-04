@@ -1,0 +1,97 @@
+
+gw_5.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gw_5/gw4_Head
+  rotate: false
+  xy: 432, 292
+  size: 303, 200
+  orig: 303, 200
+  offset: 0, 0
+  index: -1
+gw_5/gw4_Mouth
+  rotate: false
+  xy: 221, 7
+  size: 161, 170
+  orig: 161, 170
+  offset: 0, 0
+  index: -1
+gw_5/gw5_Body
+  rotate: false
+  xy: 2, 179
+  size: 428, 313
+  orig: 428, 313
+  offset: 0, 0
+  index: -1
+gw_5/gw5_L_Arm
+  rotate: true
+  xy: 956, 379
+  size: 113, 53
+  orig: 113, 53
+  offset: 0, 0
+  index: -1
+gw_5/gw5_L_Arm2
+  rotate: false
+  xy: 613, 163
+  size: 79, 127
+  orig: 79, 127
+  offset: 0, 0
+  index: -1
+gw_5/gw5_L_Foot
+  rotate: false
+  xy: 2, 6
+  size: 217, 171
+  orig: 217, 171
+  offset: 0, 0
+  index: -1
+gw_5/gw5_L_Hand
+  rotate: false
+  xy: 749, 226
+  size: 74, 93
+  orig: 74, 93
+  offset: 0, 0
+  index: -1
+gw_5/gw5_L_Leg
+  rotate: true
+  xy: 384, 2
+  size: 143, 179
+  orig: 143, 179
+  offset: 0, 0
+  index: -1
+gw_5/gw5_R_Arm
+  rotate: true
+  xy: 694, 177
+  size: 113, 53
+  orig: 113, 53
+  offset: 0, 0
+  index: -1
+gw_5/gw5_R_Arm2
+  rotate: false
+  xy: 565, 18
+  size: 79, 127
+  orig: 79, 127
+  offset: 0, 0
+  index: -1
+gw_5/gw5_R_Foot
+  rotate: false
+  xy: 737, 321
+  size: 217, 171
+  orig: 217, 171
+  offset: 0, 0
+  index: -1
+gw_5/gw5_R_Hand
+  rotate: false
+  xy: 825, 226
+  size: 74, 93
+  orig: 74, 93
+  offset: 0, 0
+  index: -1
+gw_5/gw5_R_Leg
+  rotate: true
+  xy: 432, 147
+  size: 143, 179
+  orig: 143, 179
+  offset: 0, 0
+  index: -1

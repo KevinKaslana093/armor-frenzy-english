@@ -1,0 +1,90 @@
+
+gw_15.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kl_arml
+  rotate: false
+  xy: 166, 2
+  size: 136, 176
+  orig: 136, 176
+  offset: 0, 0
+  index: -1
+kl_armr
+  rotate: true
+  xy: 643, 604
+  size: 134, 178
+  orig: 134, 178
+  offset: 0, 0
+  index: -1
+kl_body
+  rotate: false
+  xy: 2, 478
+  size: 457, 433
+  orig: 457, 433
+  offset: 0, 0
+  index: -1
+kl_bozi
+  rotate: false
+  xy: 461, 689
+  size: 180, 222
+  orig: 180, 222
+  offset: 0, 0
+  index: -1
+kl_head
+  rotate: false
+  xy: 823, 588
+  size: 161, 151
+  orig: 161, 151
+  offset: 0, 0
+  index: -1
+kl_legl
+  rotate: false
+  xy: 303, 298
+  size: 137, 178
+  orig: 137, 178
+  offset: 0, 0
+  index: -1
+kl_legr
+  rotate: true
+  xy: 624, 465
+  size: 137, 177
+  orig: 137, 177
+  offset: 0, 0
+  index: -1
+kl_shoulderl
+  rotate: false
+  xy: 461, 517
+  size: 161, 170
+  orig: 161, 170
+  offset: 0, 0
+  index: -1
+kl_shoulderr
+  rotate: false
+  xy: 2, 7
+  size: 162, 171
+  orig: 162, 171
+  offset: 0, 0
+  index: -1
+kl_thighl
+  rotate: false
+  xy: 643, 740
+  size: 158, 171
+  orig: 158, 171
+  offset: 0, 0
+  index: -1
+kl_thighr
+  rotate: false
+  xy: 803, 741
+  size: 157, 170
+  orig: 157, 170
+  offset: 0, 0
+  index: -1
+kl_weiba
+  rotate: false
+  xy: 2, 180
+  size: 299, 296
+  orig: 299, 296
+  offset: 0, 0
+  index: -1

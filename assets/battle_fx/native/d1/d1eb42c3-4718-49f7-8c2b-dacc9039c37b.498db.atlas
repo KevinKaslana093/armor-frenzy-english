@@ -1,0 +1,62 @@
+
+gw_4.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gw_4/gw4_Body
+  rotate: false
+  xy: 2, 573
+  size: 666, 400
+  orig: 666, 400
+  offset: 0, 0
+  index: -1
+gw_4/gw4_Head
+  rotate: false
+  xy: 2, 223
+  size: 314, 348
+  orig: 314, 348
+  offset: 0, 0
+  index: -1
+gw_4/gw4_L_Hand
+  rotate: false
+  xy: 670, 640
+  size: 136, 112
+  orig: 136, 112
+  offset: 0, 0
+  index: -1
+gw_4/gw4_L_Leg
+  rotate: false
+  xy: 318, 440
+  size: 205, 131
+  orig: 205, 131
+  offset: 0, 0
+  index: -1
+gw_4/gw4_L_Leg2
+  rotate: false
+  xy: 2, 2
+  size: 161, 219
+  orig: 161, 219
+  offset: 0, 0
+  index: -1
+gw_4/gw4_R_Hand
+  rotate: false
+  xy: 165, 109
+  size: 136, 112
+  orig: 136, 112
+  offset: 0, 0
+  index: -1
+gw_4/gw4_R_Leg
+  rotate: true
+  xy: 833, 768
+  size: 205, 131
+  orig: 205, 131
+  offset: 0, 0
+  index: -1
+gw_4/gw4_R_Leg2
+  rotate: false
+  xy: 670, 754
+  size: 161, 219
+  orig: 161, 219
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,83 @@
+
+gw_6.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1
+  rotate: false
+  xy: 405, 219
+  size: 275, 281
+  orig: 275, 281
+  offset: 0, 0
+  index: -1
+images/10
+  rotate: true
+  xy: 107, 2
+  size: 66, 88
+  orig: 66, 88
+  offset: 0, 0
+  index: -1
+images/11
+  rotate: false
+  xy: 794, 193
+  size: 110, 108
+  orig: 110, 108
+  offset: 0, 0
+  index: -1
+images/2
+  rotate: false
+  xy: 2, 70
+  size: 331, 127
+  orig: 331, 127
+  offset: 0, 0
+  index: -1
+images/3
+  rotate: false
+  xy: 2, 3
+  size: 103, 65
+  orig: 103, 65
+  offset: 0, 0
+  index: -1
+images/4
+  rotate: false
+  xy: 682, 303
+  size: 162, 197
+  orig: 162, 197
+  offset: 0, 0
+  index: -1
+images/5
+  rotate: false
+  xy: 846, 303
+  size: 162, 197
+  orig: 162, 197
+  offset: 0, 0
+  index: -1
+images/6
+  rotate: true
+  xy: 335, 94
+  size: 103, 65
+  orig: 103, 65
+  offset: 0, 0
+  index: -1
+images/7
+  rotate: false
+  xy: 2, 199
+  size: 401, 301
+  orig: 401, 301
+  offset: 0, 0
+  index: -1
+images/8
+  rotate: false
+  xy: 906, 213
+  size: 66, 88
+  orig: 66, 88
+  offset: 0, 0
+  index: -1
+images/9
+  rotate: false
+  xy: 682, 193
+  size: 110, 108
+  orig: 110, 108
+  offset: 0, 0
+  index: -1
